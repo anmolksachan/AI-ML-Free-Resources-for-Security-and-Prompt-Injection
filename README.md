@@ -88,6 +88,7 @@ Understanding how LLMs work is critical before attacking them.
 | [Andrej Karpathy — Let's build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE) | Video | Free — tokenization underpins token smuggling, homoglyph and Unicode attacks |
 | [Hugging Face NLP Course](https://huggingface.co/learn/nlp-course) | Course | Free |
 | [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) | Course | Free — tool calling and agent loops from first principles |
+| [ExplainTheHack AI Security Foundations](https://explainthehack.com/tracks/ai-security-foundations) | Course | Free — how LLM apps build prompts, how agents call tools, RAG and embeddings, and MCP/A2A, ending with indirect prompt injection |
 | [LLM University by Cohere](https://llmu.cohere.com/) | Course | Free |
 | [Prompt Engineering Guide](https://www.promptingguide.ai/) | Guide | Free |
 | [The Illustrated Transformer — Jay Alammar](https://jalammar.github.io/illustrated-transformer/) | Article | Free · `Foundational` |
