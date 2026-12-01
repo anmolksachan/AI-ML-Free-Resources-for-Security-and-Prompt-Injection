@@ -649,6 +649,7 @@ Key areas to test when assessing an LLM-powered application:
 | [Armorer Guard](https://github.com/ArmorerLabs/Armorer-Guard) | Local Rust scanner for AI-agent prompt injection, credential leakage, exfiltration, MCP context, risky tool-call enforcement · `Unverified` |
 | [PIC Standard](https://github.com/madeinplutofabio/pic-standard) | Protocol to block unauthorized agent actions via intent + provenance checks · `Unverified` |
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Local pre-install static scanner for OpenClaw/ClawHub agent skills (`SKILL.md` and bundled files): instruction override, hidden text, credential reads, exfiltration, remote-exec installs, persistence; baseline integrity pinning and quarantine · `Unverified` |
+| [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Open-source scanner for MCP servers: traces tool inputs to command, file and network sinks in source trees in six languages, npm and PyPI packages and live servers, flags servers reachable without authentication and poisoned tool descriptions, and reports coverage gaps · `Unverified` |
 
 ### Defensive / Scanning Tools
 
