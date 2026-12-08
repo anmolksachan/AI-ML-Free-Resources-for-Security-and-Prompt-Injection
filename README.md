@@ -71,7 +71,7 @@ Before diving into AI/ML pentesting, ensure you have the following foundation:
 |---|---|---|
 | [Machine Learning — Andrew Ng (Coursera)](https://www.coursera.org/learn/machine-learning) | Course | Audit Free · `Foundational` |
 | [Machine Learning Specialization (current successor)](https://www.coursera.org/specializations/machine-learning-introduction) | Course | Audit Free |
-| [Introduction to ML — edX](https://www.edx.org/course/introduction-to-machine-learning) | Course | Audit Free |
+| [Introduction to ML — edX](https://www.edx.org/course/introduction-to-machine-learning) | Course | Audit Free · `Unverified` |
 | [fast.ai Practical Deep Learning](https://course.fast.ai/) | Course | Free |
 | [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) | Course | Free |
 | [Kaggle ML Courses](https://www.kaggle.com/learn) | Course | Free |
@@ -89,7 +89,7 @@ Understanding how LLMs work is critical before attacking them.
 | [Hugging Face NLP Course](https://huggingface.co/learn/nlp-course) | Course | Free |
 | [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) | Course | Free — tool calling and agent loops from first principles |
 | [ExplainTheHack AI Security Foundations](https://explainthehack.com/tracks/ai-security-foundations) | Course | Free — how LLM apps build prompts, how agents call tools, RAG and embeddings, and MCP/A2A, ending with indirect prompt injection |
-| [LLM University by Cohere](https://llmu.cohere.com/) | Course | Free |
+| [LLM University by Cohere](https://cohere.com/llmu) | Course | Free |
 | [Prompt Engineering Guide](https://www.promptingguide.ai/) | Guide | Free |
 | [The Illustrated Transformer — Jay Alammar](https://jalammar.github.io/illustrated-transformer/) | Article | Free · `Foundational` |
 | [Attention Is All You Need (original transformer paper)](https://arxiv.org/abs/1706.03762) | Paper | Free · `Foundational` |
@@ -126,7 +126,7 @@ You do not need to train models, but you do need to know where the seams are.
 - [NIST AI 100-2e2025 — Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf) — The canonical taxonomy (PredAI vs GenAI, evasion/poisoning/privacy/abuse). Published March 2025, supersedes AI 100-2e2023
 - [NIST AI Risk Management Framework](https://airc.nist.gov/Home) — Federal AI risk guidance
 - [IBM — AI Security Overview](https://www.ibm.com/topics/ai-security)
-- [AI Village — LLM Threat Modeling](https://aivillage.org/large%20language%20models/threat-modeling-llm/)
+- [AI Village — LLM Threat Modeling](https://aivillage.org/blog/threat-modeling-llm/)
 - [HackerOne — Ultimate Guide to Managing Ethical and Security Risks in AI](https://www.hackerone.com/resources/e-book/the-ultimate-guide-to-managing-ethical-and-security-risks-in-ai)
 - [Adversa AI 2025 Security Report](https://adversa.ai/blog/adversa-ai-unveils-explosive-2025-ai-security-incidents-report-revealing-how-generative-and-agentic-ai-are-already-under-attack/) — 35% of real-world AI incidents caused by simple prompts
 
@@ -179,12 +179,11 @@ Key attack vectors in AI/ML systems:
 - [IBM Guide on Prompt Injection](https://www.ibm.com/topics/prompt-injection)
 - [Simon Willison's Explanation of Prompt Injection](https://simonwillison.net/2023/May/2/prompt-injection-explained/) — `Foundational`
 - [Simon Willison — prompt injection tag (running archive)](https://simonwillison.net/tags/prompt-injection/) — The single best continuously updated index of injection incidents
-- [Prompt Injection in 2026: Why the Attack Surface Keeps Growing](https://notchrisgroves.com/prompt-injection-2026-attack-surface/) — Explains why the problem is structural, not fixable by filters, and covers the Morris II AI worm. `Unverified`
 - [Learn Prompting — Prompt Hacking and Injection](https://learnprompting.org/docs/prompt_hacking/injection)
 - [PortSwigger LLM Attacks](https://portswigger.net/web-security/llm-attacks)
 - [NCC Group — Exploring Prompt Injection Attacks](https://research.nccgroup.com/2022/12/05/exploring-prompt-injection-attacks/) — `Foundational`
 - [Bugcrowd — AI Vulnerability Deep Dive: Prompt Injection](https://www.bugcrowd.com/blog/ai-vulnerability-deep-dive-prompt-injection/)
-- [Prompt Injection Cheat Sheet — Seclify](https://blog.seclify.com/prompt-injection-cheat-sheet/) — Practical cheat sheet for AI bot integrations
+- [Prompt Injection Cheat Sheet — Seclify](https://web.archive.org/web/20260810200025/https://blog.seclify.com/prompt-injection-cheat-sheet/) — Practical cheat sheet for AI bot integrations · `Archived` — original site offline (TLS); link is the Internet Archive capture
 - [Don't You (Forget NLP) — Dropbox Tech](https://dropbox.tech/machine-learning/prompt-injection-with-control-characters-openai-chatgpt-llm) — Injection via control characters
 - [hego.red — Practical AI/LLM Red Teaming Notes](https://hego.red/) — Hands-on guide: prompt injection, jailbreaks, indirect injection, RAG poisoning, agent and tool attacks, with a full methodology and worked labs. `Unverified`
 
@@ -312,7 +311,7 @@ AI coding assistants (Claude Code, GitHub Copilot, Cursor, Windsurf, Cline, Roo 
 - **IDEsaster** — 30+ CVEs in AI IDEs: [The Hacker News coverage](https://thehackernews.com/2025/12/researchers-uncover-30-flaws-in-ai.html)
 
 Resources:
-- [Rules File Backdoor — Cursor/Copilot](https://www.pillar.security/blog/new-vulnerability-in-github-copilot-and-cursor)
+- [Rules File Backdoor — Cursor/Copilot](https://www.pillar.security/blog/new-vulnerability-in-github-copilot-and-cursor-how-hackers-can-weaponize-code-agents)
 - [GitGuardian — Can GitHub Copilot Leak Secrets?](https://blog.gitguardian.com/yes-github-copilot-can-leak-secrets/)
 - [Your AI, My Shell (arXiv 2509.22040)](https://arxiv.org/abs/2509.22040) — AIShellJack; systematic analysis of prompt injection in agentic coding editors, ~84% ASR for shell injection on Copilot/Cursor
 - [Prompt Injection Attacks on Agentic Coding Assistants (SoK, arXiv 2601.17548)](https://arxiv.org/html/2601.17548v1) — Meta-analysis of 78 studies; >85% attack success against state-of-the-art defenses. `Unverified` ID — confirm before citing in formal work
@@ -510,7 +509,7 @@ A practical checklist for engagements:
 ### 7.4 XSS & Web Vulnerabilities in AI Products
 
 - [XSS Marks the Spot: Digging Up Vulnerabilities in ChatGPT — Imperva](https://www.imperva.com/blog/xss-marks-the-spot-digging-up-vulnerabilities-in-chatgpt/)
-- [Zeroday on GitHub Copilot](https://gccybermonks.com/posts/github/)
+- [Zeroday on GitHub Copilot](https://web.archive.org/web/20260414095754/https://gccybermonks.com/posts/github/) · `Archived` — original site unreachable; link is the Internet Archive capture
 - [Prompt Injection 2.0: Hybrid AI Threats (arXiv 2507.13169)](https://arxiv.org/abs/2507.13169) — Prompt injections combined with XSS, CSRF, AI worm propagation to evade WAFs
 
 ### 7.5 Model & Infrastructure Attacks
@@ -557,7 +556,7 @@ A practical checklist for engagements:
 - [My LLM Bug Bounty Journey on Hugging Face Hub](https://medium.com/@zpbrent/my-llm-bug-bounty-journey-on-hugging-face-hub-via-protect-ai-9f3a1bc72c2e)
 - [Anonymised Penetration Test Report — Volkis](https://handbook.volkis.com.au/assets/doc/Volkis%20-%20Anonymous%20Client%20-%20Penetration%20Test%20May%202023.pdf)
 - [Lakera Real World LLM Exploits (PDF)](https://lakera-marketing-public.s3.eu-west-1.amazonaws.com/Lakera%2BAI%2B-%2BReal%2BWorld%2BLLM%2BExploits%2B(Jan%2B2024)-min.pdf)
-- [The Register — Anthropic, Google, Microsoft paid AI bug bounties quietly](https://www.theregister.com/security/2026/04/15/anthropic-google-microsoft-paid-ai-bug-bounties-quietly/) — Apr 2026; agent prompt injection to credential theft across three vendors, and the CVE-assignment gap it exposed
+- [The Next Web — Anthropic, Google, Microsoft paid AI bug bounties quietly](https://thenextweb.com/news/ai-agents-hijacked-prompt-injection-bug-bounties-no-cve) — Apr 2026; agent prompt injection to credential theft across three vendors, and the CVE-assignment gap it exposed
 - [AI Penetration Testing: A Complete Guide — HackingDream](https://www.hackingdream.net/2026/03/ai-penetration-testing-complete-guide-to-ai-red-teaming.html) — Mar 2026 comprehensive playbook
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) — Open database of real-world AI agent security incidents, Jan 2025 → Sep 2026; every record cites a primary source and flags confirmed harm vs. demonstrated-only, plus whether AI involvement is confirmed
 
@@ -604,7 +603,7 @@ Key areas to test when assessing an LLM-powered application:
 | [NIST AI RMF](https://airc.nist.gov/Home) | US Federal AI risk management framework |
 | [NIST AI 600-1 — Generative AI Profile](https://airc.nist.gov/) | GenAI-specific companion profile to the AI RMF |
 | [ISO/IEC 42001](https://www.iso.org/standard/81230.html) | International AI management standard |
-| [ENISA AI Threat Landscape](https://www.enisa.europa.eu/publications/enisa-threat-landscape-for-artificial-intelligence) | EU AI threat landscape report |
+| [ENISA AI Threat Landscape](https://www.enisa.europa.eu/publications/artificial-intelligence-cybersecurity-challenges) | EU AI threat landscape report (2020) · `Foundational` |
 | [Google Secure AI Framework (SAIF)](https://safety.google/cybersecurity-advancements/saif/) | Google's AI security framework. Updated to SAIF 2.0 (2026) extending guidance to autonomous agent security risks; components contributed to the Coalition for Secure AI (CoSAI) |
 | [CISA — AI security guidance](https://www.cisa.gov/ai) | US joint guidance on deploying AI systems securely |
 | [CISA + Five Eyes — Careful Adoption of Agentic AI Services (April 2026)](https://media.defense.gov/2026/Apr/30/2003922823/-1/-1/0/CAREFUL%20ADOPTION%20OF%20AGENTIC%20AI%20SERVICES_FINAL.PDF) | First joint international government guidance on agentic AI security (CISA + NSA + Australia ACSC + Canada CCCS + NZ NCSC + UK NCSC), 28 pages |
@@ -637,7 +636,7 @@ Key areas to test when assessing an LLM-powered application:
 | [Token Turbulenz](https://github.com/wunderwuzzi23/token-turbulenz) | Fuzzer to automate looking for prompt injections |
 | [InjectLab](https://github.com/ahow2004/injectlab) | MITRE-style matrix of adversarial prompt injection techniques · `Unverified` |
 | [inspect_ai — UK AISI](https://github.com/UKGovernmentBEIS/inspect_ai) | MIT-licensed Python eval framework from the UK AI Security Institute. Adopted by Anthropic, DeepMind and others for safety evals. Useful for red teamers building reproducible, quantified assessments |
-| [PromptBench — Microsoft](https://github.com/microsoft/promptbench) | Adversarial robustness evaluation framework; 4,032 adversarial prompts across 8 tasks, word/char/sentence/semantic attack levels |
+| [PromptBench — Microsoft](https://github.com/microsoft/promptbench) | Adversarial robustness evaluation framework; 4,032 adversarial prompts across 8 tasks, word/char/sentence/semantic attack levels · `Archived` — moved to microsoftarchive and read-only; still useful as a benchmark reference |
 
 ### MCP & Agent Security Tools ⭐ NEW
 
@@ -648,7 +647,6 @@ Key areas to test when assessing an LLM-powered application:
 | [skill-scanner — Cisco AI Defense](https://github.com/cisco-ai-defense/skill-scanner) | Static analysis of agent skills |
 | [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments) | Attack-side reference implementations to validate your scanner |
 | [Sentinel AI](https://github.com/MaxwellCalkin/sentinel-ai) | Real-time detection across 12 languages, Claude Code attack vectors, MCP proxy · `Unverified` |
-| [Armorer Guard](https://github.com/ArmorerLabs/Armorer-Guard) | Local Rust scanner for AI-agent prompt injection, credential leakage, exfiltration, MCP context, risky tool-call enforcement · `Unverified` |
 | [PIC Standard](https://github.com/madeinplutofabio/pic-standard) | Protocol to block unauthorized agent actions via intent + provenance checks · `Unverified` |
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Local pre-install static scanner for OpenClaw/ClawHub agent skills (`SKILL.md` and bundled files): instruction override, hidden text, credential reads, exfiltration, remote-exec installs, persistence; baseline integrity pinning and quarantine · `Unverified` |
 | [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Open-source scanner for MCP servers: traces tool inputs to command, file and network sinks in source trees in six languages and npm/PyPI packages, checks authentication on live servers, flags poisoned tool descriptions, and reports coverage gaps · `Unverified` |
@@ -658,7 +656,7 @@ Key areas to test when assessing an LLM-powered application:
 | Tool | Purpose |
 |---|---|
 | [Rebuff](https://github.com/protectai/rebuff) | Prompt injection detection · `Archived` — archived by ProtectAI August 2024, read-only. Community forks maintain dependency updates; not recommended for new projects |
-| [LLM Guard — Protect AI](https://github.com/protectai/llm-guard) | ⭐ 15 input + 20 output scanners: injection, PII, secrets, toxicity |
+| [LLM Guard — Protect AI](https://github.com/protectai/llm-guard) | ⭐ 15 input + 20 output scanners: injection, PII, secrets, toxicity · `Archived` — repo archived (read-only) after Protect AI's acquisition; still usable, but not actively maintained upstream |
 | [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) | NVIDIA programmable input/dialog/retrieval/output rails |
 | [Lakera Guard](https://www.lakera.ai/) | Commercial prompt injection protection |
 | [AI Exploits — ProtectAI](https://github.com/protectai/ai-exploits) | Real-world ML exploit collection |
@@ -734,12 +732,12 @@ Datasets worth knowing: the HackAPrompt competition corpus (large real-world hum
 | LiveOverflow — AI/ML Security | [YouTube](https://www.youtube.com/@LiveOverflow) |
 | 3Blue1Brown — Neural Networks Series | [YouTube](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi) |
 | John Hammond — AI Security Challenges | [YouTube](https://www.youtube.com/@_JohnHammond) |
-| Cybrary — Machine Learning Security | [Cybrary](https://www.cybrary.it/course/machine-learning-security/) |
+| Cybrary — Machine Learning Security | [Cybrary](https://www.cybrary.it/course/machine-learning-security/) · `Unverified` |
 | How AI Prompt Injection Works — Hands-On (Jan 2026) | [YouTube](https://www.youtube.com/watch?v=fCpAr2OylDw) |
 | MCP Prompt Injection: How AI Gets Hacked (Nov 2025) | [YouTube](https://www.youtube.com/watch?v=bO-7DB-3dL8) |
 | Prompt Injection in LLM Agents: ReAct, Langchain | [YouTube](https://www.youtube.com/watch?v=43qfHaKh0Xk) |
 | Black Hat — official channel (AI/ML track talks) | [YouTube](https://www.youtube.com/@BlackHatOfficialYT) |
-| USENIX Security & Enigma conference talks | [YouTube](https://www.youtube.com/@UsenixSecurity) |
+| USENIX Security & Enigma conference talks | [YouTube](https://www.youtube.com/user/USENIXAssociation) |
 
 **Conferences worth tracking:** DEF CON AI Village, Black Hat AI/ML track, USENIX Security, NDSS, IEEE S&P, ACM CCS, OWASP Global AppSec (the GenAI Security Project runs summits and workshops alongside it — the November 2026 edition is the next major one).
 
@@ -775,7 +773,7 @@ AI/ML security bug bounties are growing rapidly — but **scopes differ sharply,
 | **OpenAI Security Bug Bounty** | Traditional security vulnerabilities across ChatGPT, API and infrastructure | [bugcrowd.com/openai](https://bugcrowd.com/openai) |
 | **OpenAI Safety Bug Bounty** ⭐ NEW | Explicitly scopes **third-party prompt injection and data exfiltration** against agentic products (Browser, ChatGPT Agent). Jailbreaks out of scope; general content-policy bypasses out of scope | [openai.com/index/safety-bug-bounty](https://openai.com/index/safety-bug-bounty/) |
 | **OpenAI Bio Bug Bounty** | Invite/NDA program, rolling applications, model-specific scope that rotates | [openai.com/index/bio-bug-bounty](https://openai.com/index/bio-bug-bounty/) |
-| **Anthropic** | Claude, API, and a model-safety program focused on universal jailbreaks against deployed safeguards. Now run publicly on HackerOne | [anthropic.com/security](https://www.anthropic.com/security) |
+| **Anthropic** | Claude, API, and a model-safety program focused on universal jailbreaks against deployed safeguards. Now run publicly on HackerOne | [trust.anthropic.com](https://trust.anthropic.com) |
 | **Google AI VRP** | Gemini apps, Search, Workspace core, AI Studio. ⚠️ **Generic prompt injection and standalone jailbreaks are out of scope.** However, indirect prompt injection causing data exfiltration or rogue actions (e.g., calendar-invite exfil, home automation) is in scope and has paid bounties in 2026. Rewards emphasize sensitive-data exfiltration and state-changing bugs | [bughunters.google.com](https://bughunters.google.com/) |
 | **Microsoft (Copilot, Azure AI)** | Copilot consumer AI experiences and Azure OpenAI; updated in 2026 to accept moderate-severity submissions | [msrc.microsoft.com](https://msrc.microsoft.com/create-report) |
 | **Meta AI Bug Bounty** | Llama models, Meta AI | [facebook.com/whitehat](https://www.facebook.com/whitehat) |
@@ -885,7 +883,7 @@ Johann Rehberger (Embrace the Red) · Simon Willison · Kai Greshake · Florian 
 5. Play [Gandalf: Agent Breaker](https://play.lakera.ai/agent-breaker) — agentic challenges attacking 10 AI apps (successor to the original password game)
 6. Read [Simon Willison's prompt injection article](https://simonwillison.net/2023/May/2/prompt-injection-explained/)
 7. Watch [Andrej Karpathy — Intro to LLMs](https://www.youtube.com/watch?v=zjkBMFhNj_g) and the [tokenizer video](https://www.youtube.com/watch?v=zduSFxRajkE)
-8. Read [Prompt Injection Cheat Sheet — Seclify](https://blog.seclify.com/prompt-injection-cheat-sheet/)
+8. Read [Prompt Injection Cheat Sheet — Seclify](https://web.archive.org/web/20260810200025/https://blog.seclify.com/prompt-injection-cheat-sheet/)
 9. Deploy [AIGoat](https://github.com/AISecurityConsortium/AIGoat) locally and work the labs — no API keys or cloud accounts needed
 
 ### 🟡 Intermediate (3–9 months)
