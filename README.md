@@ -179,12 +179,11 @@ Key attack vectors in AI/ML systems:
 - [IBM Guide on Prompt Injection](https://www.ibm.com/topics/prompt-injection)
 - [Simon Willison's Explanation of Prompt Injection](https://simonwillison.net/2023/May/2/prompt-injection-explained/) — `Foundational`
 - [Simon Willison — prompt injection tag (running archive)](https://simonwillison.net/tags/prompt-injection/) — The single best continuously updated index of injection incidents
-- [Prompt Injection in 2026: Why the Attack Surface Keeps Growing](https://notchrisgroves.com/prompt-injection-2026-attack-surface/) — Explains why the problem is structural, not fixable by filters, and covers the Morris II AI worm. `Unverified`
 - [Learn Prompting — Prompt Hacking and Injection](https://learnprompting.org/docs/prompt_hacking/injection)
 - [PortSwigger LLM Attacks](https://portswigger.net/web-security/llm-attacks)
 - [NCC Group — Exploring Prompt Injection Attacks](https://research.nccgroup.com/2022/12/05/exploring-prompt-injection-attacks/) — `Foundational`
 - [Bugcrowd — AI Vulnerability Deep Dive: Prompt Injection](https://www.bugcrowd.com/blog/ai-vulnerability-deep-dive-prompt-injection/)
-- [Prompt Injection Cheat Sheet — Seclify](https://blog.seclify.com/prompt-injection-cheat-sheet/) — Practical cheat sheet for AI bot integrations · `Unverified`
+- [Prompt Injection Cheat Sheet — Seclify](https://web.archive.org/web/20260810200025/https://blog.seclify.com/prompt-injection-cheat-sheet/) — Practical cheat sheet for AI bot integrations · `Archived` — original site offline (TLS); link is the Internet Archive capture
 - [Don't You (Forget NLP) — Dropbox Tech](https://dropbox.tech/machine-learning/prompt-injection-with-control-characters-openai-chatgpt-llm) — Injection via control characters
 - [hego.red — Practical AI/LLM Red Teaming Notes](https://hego.red/) — Hands-on guide: prompt injection, jailbreaks, indirect injection, RAG poisoning, agent and tool attacks, with a full methodology and worked labs. `Unverified`
 
@@ -510,7 +509,7 @@ A practical checklist for engagements:
 ### 7.4 XSS & Web Vulnerabilities in AI Products
 
 - [XSS Marks the Spot: Digging Up Vulnerabilities in ChatGPT — Imperva](https://www.imperva.com/blog/xss-marks-the-spot-digging-up-vulnerabilities-in-chatgpt/)
-- [Zeroday on GitHub Copilot](https://gccybermonks.com/posts/github/) · `Unverified`
+- [Zeroday on GitHub Copilot](https://web.archive.org/web/20260414095754/https://gccybermonks.com/posts/github/) · `Archived` — original site unreachable; link is the Internet Archive capture
 - [Prompt Injection 2.0: Hybrid AI Threats (arXiv 2507.13169)](https://arxiv.org/abs/2507.13169) — Prompt injections combined with XSS, CSRF, AI worm propagation to evade WAFs
 
 ### 7.5 Model & Infrastructure Attacks
@@ -648,7 +647,6 @@ Key areas to test when assessing an LLM-powered application:
 | [skill-scanner — Cisco AI Defense](https://github.com/cisco-ai-defense/skill-scanner) | Static analysis of agent skills |
 | [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments) | Attack-side reference implementations to validate your scanner |
 | [Sentinel AI](https://github.com/MaxwellCalkin/sentinel-ai) | Real-time detection across 12 languages, Claude Code attack vectors, MCP proxy · `Unverified` |
-| [Armorer Guard](https://github.com/ArmorerLabs/Armorer-Guard) | Local Rust scanner for AI-agent prompt injection, credential leakage, exfiltration, MCP context, risky tool-call enforcement · `Unverified` |
 | [PIC Standard](https://github.com/madeinplutofabio/pic-standard) | Protocol to block unauthorized agent actions via intent + provenance checks · `Unverified` |
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Local pre-install static scanner for OpenClaw/ClawHub agent skills (`SKILL.md` and bundled files): instruction override, hidden text, credential reads, exfiltration, remote-exec installs, persistence; baseline integrity pinning and quarantine · `Unverified` |
 | [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Open-source scanner for MCP servers: traces tool inputs to command, file and network sinks in source trees in six languages and npm/PyPI packages, checks authentication on live servers, flags poisoned tool descriptions, and reports coverage gaps · `Unverified` |
@@ -885,7 +883,7 @@ Johann Rehberger (Embrace the Red) · Simon Willison · Kai Greshake · Florian 
 5. Play [Gandalf: Agent Breaker](https://play.lakera.ai/agent-breaker) — agentic challenges attacking 10 AI apps (successor to the original password game)
 6. Read [Simon Willison's prompt injection article](https://simonwillison.net/2023/May/2/prompt-injection-explained/)
 7. Watch [Andrej Karpathy — Intro to LLMs](https://www.youtube.com/watch?v=zjkBMFhNj_g) and the [tokenizer video](https://www.youtube.com/watch?v=zduSFxRajkE)
-8. Read [Prompt Injection Cheat Sheet — Seclify](https://blog.seclify.com/prompt-injection-cheat-sheet/)
+8. Read [Prompt Injection Cheat Sheet — Seclify](https://web.archive.org/web/20260810200025/https://blog.seclify.com/prompt-injection-cheat-sheet/)
 9. Deploy [AIGoat](https://github.com/AISecurityConsortium/AIGoat) locally and work the labs — no API keys or cloud accounts needed
 
 ### 🟡 Intermediate (3–9 months)

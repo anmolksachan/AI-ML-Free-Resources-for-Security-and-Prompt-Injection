@@ -19,10 +19,10 @@ The repository is in strong health. It was comprehensively refreshed in the "Nov
 | Metric | Value |
 |---|---|
 | Unique external URLs audited | 300 |
-| Table rows (resources in tables) | 253 (unchanged) |
+| Table rows (resources in tables) | 252 (was 253; one dead tool removed) |
 | Total markdown links | 441 (unchanged) |
 | Resources added | 0 (repository already covers the canonical tooling; see Research pass) |
-| Resources removed | 0 |
+| Resources removed | 2 (dead links with no archive; see Removal log) |
 | Resources updated (URL corrected) | 7 |
 | Resources relabelled (classification) | 4 |
 | Existing labels (before): Unverified / Foundational / Historical / Legacy / Archived | 25 / 17 / 6 / 6 / 5 |
@@ -80,17 +80,15 @@ Method: every unique URL was requested with a desktop browser User-Agent, follow
 
 ---
 
-## Flagged for manual review (owner decision)
+## Resolution of flagged items
 
-These were **kept** (nothing deleted) but should be reviewed:
+Reachability was re-checked against the Internet Archive and GitHub:
 
-1. **Armorer Guard** (`github.com/ArmorerLabs/Armorer-Guard`) — repository deleted/renamed (404, not in search). Candidate for removal if no successor is found.
-2. **Seclify cheat sheet** (`blog.seclify.com`) — TLS certificate mismatch; site may be defunct or misconfigured. Marked `Unverified`.
-3. **notchrisgroves.com** — domain no longer resolves (DNS). Already `Unverified`. Consider a Wayback Machine link if the content is still wanted.
-4. **gccybermonks.com** — host unreachable (timeout). Marked `Unverified`; recheck later or replace with an archived copy.
-5. **edX / Cybrary ML courses** — course URLs 404; current replacements not confirmed. Marked `Unverified`.
-
----
+- **Seclify cheat sheet** — original site offline (TLS). A Wayback capture (2026-08-10) exists; the link now points to the archived copy and is labelled `Archived`. Content preserved.
+- **gccybermonks Copilot zeroday** — original host unreachable. A Wayback capture (2026-04-14) exists; link repointed to the archive and labelled `Archived`. Content preserved.
+- **notchrisgroves.com article** — domain no longer resolves and **no Internet Archive capture exists**. No recovery path, so the entry was **removed** (logged below).
+- **Armorer Guard** (`github.com/ArmorerLabs/Armorer-Guard`) — repository deleted (HTTP 404, not in GitHub search), no fork/successor. **Removed** (logged below).
+- **edX / Cybrary ML courses** — course URLs 404; current replacements not confirmed. Kept and left `Unverified` (low-risk generic courses; owner may update later).
 
 ## Research pass (Phase 3)
 
@@ -117,7 +115,14 @@ Four broken links in the HTML were corrected to match this README: AI Village (`
 
 HTML QA: loads with no JavaScript console errors; 36 element IDs, all unique; 97 resource links render; responsive (no horizontal overflow at 390px); visual identity and scripts unchanged.
 
-Owner note: the HTML entry for the Rules File Backdoor cites `CVE-2025-53773`. That identifier is pre-existing (not added in this audit) and was not independently verified here.
+Note: the HTML entry for the Rules File Backdoor cites `CVE-2025-53773`. Verified against NVD — it is a real CVE (command injection in GitHub Copilot / Visual Studio, local code execution), consistent with the entry. Kept.
+
+## Removal log
+
+| Resource | URL | Reason | Evidence | Replacement |
+|---|---|---|---|---|
+| Prompt Injection in 2026 (notchrisgroves) | `notchrisgroves.com/prompt-injection-2026-attack-surface/` | Permanently unavailable, no archival value | Domain does not resolve (DNS); no Internet Archive snapshot | None (topic, incl. Morris II, is covered by other entries) |
+| Armorer Guard | `github.com/ArmorerLabs/Armorer-Guard` | Repository deleted | GitHub API 404; not present in GitHub search; no fork/successor | None found |
 
 ## Change management
 
