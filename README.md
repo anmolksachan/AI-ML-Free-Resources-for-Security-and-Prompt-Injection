@@ -327,6 +327,7 @@ The `SKILL.md` file is the new `package.json`, and it currently ships with no si
 - [Agent Skills in the Wild (arXiv 2601.10338)](https://arxiv.org/abs/2601.10338) — Large-scale empirical security study of the skill ecosystem
 - [Malicious Agent Skills in the Wild (arXiv 2602.06547)](https://arxiv.org/abs/2602.06547) — "Do Not Mention This to the User": detection and taxonomy of in-the-wild malicious skills
 - [Cisco AI Defense — skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) — Static analyzer for agent skills
+- [shipvet — MCP & AI Instruction Security Checklist & CLI](https://bradley0710.github.io/shipvet/guides/mcp-security-hardening-checklist.html) — Free ad-free hardening guide and MIT-core zero-dependency static scanner ([GitHub](https://github.com/bradley0710/shipvet)) auditing `mcp.json`, invisible Unicode/BiDi prompt injection in `CLAUDE.md`/`AGENTS.md`/`SKILL.md`/`GEMINI.md`, leaked secrets, and offline 7-ecosystem typosquatting (plus optional online registry checks for hallucinated packages)
 - **CVE-2026-25253** — RCE in an agent skill runtime; reported as the first CVE assigned to an agentic AI system
 - **ClawHavoc campaign (2026)** — Coordinated publication of malicious skills to a public marketplace, delivering a credential stealer
 
