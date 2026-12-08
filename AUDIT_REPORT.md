@@ -111,9 +111,13 @@ The canonical offensive/defensive tooling, benchmarks, and standards suggested f
 
 ## HTML roadmap synchronization (Phase 6)
 
-Status: **pending.** The GitHub Pages roadmap (`anmolksachan.github.io/LLMPenTestHub/ai-ml-roadmap-for-pentester.html`) lives in a separate project (`LLMPenTestHub`). The specific link corrections above should be mirrored there for consistency. This is tracked as the next step and has not been performed in this branch.
+Status: **done** (on a separate branch, not deployed). The roadmap is served from the `anmolksachan.github.io` repo at `LLMPenTestHub/ai-ml-roadmap-for-pentester.html`, which deploys from `main`. Work is on branch `maintenance/roadmap-sync-2026-12`; it is not merged to `main`, so nothing is deployed.
 
----
+Four broken links in the HTML were corrected to match this README: AI Village (`/blog/` path), Pillar Rules File Backdoor (full slug), Anthropic (`trust.anthropic.com`), and the bug-bounty story (now The Next Web, visible name updated). PromptBench and LLM Guard links were left unchanged because they still resolve (archived but reachable); the HTML has no per-item status labels, so the README stays the source of truth for `Archived`/`Unverified` status.
+
+HTML QA: loads with no JavaScript console errors; 36 element IDs, all unique; 97 resource links render; responsive (no horizontal overflow at 390px); visual identity and scripts unchanged.
+
+Owner note: the HTML entry for the Rules File Backdoor cites `CVE-2025-53773`. That identifier is pre-existing (not added in this audit) and was not independently verified here.
 
 ## Change management
 
