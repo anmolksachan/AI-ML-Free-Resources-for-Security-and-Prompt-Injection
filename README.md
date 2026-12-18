@@ -202,6 +202,7 @@ Key attack vectors in AI/ML systems:
 - [PALLMs — Payloads for Attacking LLMs](https://github.com/mik0w/pallms/)
 - [L1B3RT4S — jailbreak prompt collection](https://github.com/elder-plinius/L1B3RT4S) — Large, actively updated public jailbreak corpus, useful as a regression-test set
 - [OrcaPromptVault — system prompt archive](https://github.com/Continuum-AI-Corp/OrcaPromptVault) — 119 system prompts and tool schemas from 43 shipping AI products; 44 of them recorded off the wire by a local proxy, each with the command that reproduces it, so a prompt you extracted can be diffed against a reference instead of trusted
+- [Prompt Injection Test Payloads](https://github.com/cyberchecklists/prompt-injection-test-payloads) — 60 canary-based test cases mapped to OWASP LLM Top 10 2026 (Markdown, JSONL, CSV), with a dependency-free runner for OpenAI-compatible endpoints
 
 ### 3.3 Indirect Prompt Injection
 
@@ -464,6 +465,7 @@ A practical checklist for engagements:
 | [Greshake LLM Security Tools](https://github.com/greshake/llm-security) | Proof-of-concept attacks · `Foundational` |
 | [ctf-prompt-injection by CharlesTheGreat77](https://github.com/CharlesTheGreat77/ctf-prompt-injection) | Dockerized CTF with Ollama + local LLM, progressively harder levels |
 | [ai-prompt-ctf by c-goosen](https://github.com/c-goosen/ai-prompt-ctf) | Indirect injection against tool-calling agents: RAG, function calling, ReAct |
+| [Vulnerable LLM Lab](https://github.com/cyberchecklists/vulnerable-llm-lab) | Local vulnerable AI helpdesk (Flask + Ollama or mock mode), 10 challenges mapped to OWASP LLM Top 10 2026 |
 
 ### 6.3 Tutorials
 
