@@ -560,6 +560,7 @@ A practical checklist for engagements:
 - [The Next Web — Anthropic, Google, Microsoft paid AI bug bounties quietly](https://thenextweb.com/news/ai-agents-hijacked-prompt-injection-bug-bounties-no-cve) — Apr 2026; agent prompt injection to credential theft across three vendors, and the CVE-assignment gap it exposed
 - [AI Penetration Testing: A Complete Guide — HackingDream](https://www.hackingdream.net/2026/03/ai-penetration-testing-complete-guide-to-ai-red-teaming.html) — Mar 2026 comprehensive playbook
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) — Open database of real-world AI agent security incidents, Jan 2025 → Sep 2026; every record cites a primary source and flags confirmed harm vs. demonstrated-only, plus whether AI involvement is confirmed
+- [Turning the Tables on AI Attackers — Warden Lab Notes](https://oumuamuawarden.hashnode.dev/turning-the-tables-using-a-honeypot-to-achieve-rce-against-cyber-agents) — An isolated honeypot study of how AI agents interact with untrusted services.
 
 ### 8.2 How to Find LLM Vulnerabilities
 
