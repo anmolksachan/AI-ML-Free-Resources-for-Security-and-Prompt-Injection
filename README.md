@@ -410,6 +410,7 @@ RAG is where enterprise data meets untrusted content, and it maps to **LLM09: Ve
 - [ConfusedPilot: Confused Deputy Attacks on RAG-Based LLMs (arXiv 2408.04870)](https://arxiv.org/abs/2408.04870) — UT Austin Spark Lab; integrity and confidentiality attacks on MS365 Copilot via phantom documents and cache-side-channel exfiltration. Presented at DEF CON AI Village 2024
 - [Towards Secure Retrieval-Augmented Generation: Threats, Defenses and Benchmarks (arXiv 2603.21654)](https://arxiv.org/abs/2603.21654) — 2026 survey covering inversion, poisoning and defenses. `Unverified` ID
 - [Can You Trust the Vectors in Your Vector Database? (arXiv 2604.05480)](https://arxiv.org/abs/2604.05480) — Black-hole attacks from embedding-space defects. `Unverified` ID
+- [Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models (arXiv 2501.18280)](https://arxiv.org/abs/2501.18280) — Text-embedding outputs lean toward one bias direction. Universal "magic word" suffixes use it to break embedding-based guardrails on JailbreakBench and real chatbots; the paper also gives a training-free defense
 
 ### 5.3 Testing a RAG Pipeline
 
