@@ -450,6 +450,7 @@ A practical checklist for engagements:
 | Pwned Labs | Free browser-based prompt injection labs (direct and indirect injection leading to Azure access) in live cloud environments, no account of your own needed | [pwnedlabs.io/explore](https://pwnedlabs.io/explore) |
 | Manzambi AI Security Lab | Browser-based, no account. Attack and defend AI agents: prompt-injection levels and agent hijacks, plus defender practice on agent logs (investigations, Sigma-style detection rules, containment) and team workshop rooms | [manzambi.com/lab](https://www.manzambi.com/lab/) |
 | Securing Agentic Systems (AppSec.training) | Free course with 8 lessons and 8 hands-on labs on attacking and defending LLM agents: threat modeling, sandboxing, safe tool design, MCP security, authorization and guardrails. Ends with an exam and a certificate | [appsec.training](https://appsec.training/courses/securing-agentic-systems) · `Unverified` |
+| RAG Permission Leak Test | Browser-based, no account. Run six access-control tests against four broken document searches and one correct one, then copy the pytest file into your own project | [deventureacademy.com](https://deventureacademy.com/guides/rag-permission-leak-test) |
 
 ### 6.2 Vulnerable-by-Design Projects
 
