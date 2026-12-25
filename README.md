@@ -651,6 +651,7 @@ Key areas to test when assessing an LLM-powered application:
 | [PIC Standard](https://github.com/madeinplutofabio/pic-standard) | Protocol to block unauthorized agent actions via intent + provenance checks · `Unverified` |
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Local pre-install static scanner for OpenClaw/ClawHub agent skills (`SKILL.md` and bundled files): instruction override, hidden text, credential reads, exfiltration, remote-exec installs, persistence; baseline integrity pinning and quarantine · `Unverified` |
 | [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) | Open-source scanner for MCP servers: traces tool inputs to command, file and network sinks in source trees in six languages and npm/PyPI packages, checks authentication on live servers, flags poisoned tool descriptions, and reports coverage gaps · `Unverified` |
+| [Sunglasses](https://github.com/sunglasses-dev/sunglasses) | Local scanner (MIT, beta) for text, files and MCP tool metadata: prompt injection, tool poisoning, credential exfiltration; ships a CLI, a Claude Code hook and an MCP stdio proxy |
 
 ### Defensive / Scanning Tools
 
