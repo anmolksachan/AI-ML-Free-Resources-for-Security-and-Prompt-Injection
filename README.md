@@ -60,6 +60,7 @@ Before diving into AI/ML pentesting, ensure you have the following foundation:
 
 ### Autonomous / AI-Assisted Pentest Platforms
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) — Open source (AGPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, with proof of exploitation and a local privacy gateway.
+- [Barrion](https://barrion.io/ai-pentesting) — Commercial agentic pentesting for web apps and APIs, on demand or on a schedule. Pentests are paid, and there's a free passive website scan.
 
 ---
 
