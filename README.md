@@ -676,6 +676,7 @@ Key areas to test when assessing an LLM-powered application:
 | [Awesome LLM Security — corca-ai](https://github.com/corca-ai/awesome-llm-security) | Curated LLM security list |
 | [Awesome LLM — Hannibal046](https://github.com/Hannibal046/Awesome-LLM) | Everything LLM including security |
 | [Awesome AI Security — ottosulin](https://github.com/ottosulin/awesome-ai-security) | General AI security resources |
+| [Awesome MCP Security — Puliczek](https://github.com/Puliczek/awesome-mcp-security) | MCP security papers, write-ups, scanners, gateways and vulnerable labs |
 | [LLM Hacker's Handbook](https://github.com/forcesunseen/llm-hackers-handbook) | Comprehensive hacking handbook · `Foundational` |
 | [PayloadsAllTheThings — Prompt Injection](https://swisskyrepo.github.io/PayloadsAllTheThings/Prompt%20Injection/) | Payload collection |
 | [WideOpenAI](https://github.com/WibblyOWobbly/WideOpenAI) | Jailbreak and bypass collection |
