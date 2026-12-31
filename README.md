@@ -450,6 +450,7 @@ A practical checklist for engagements:
 | Pwned Labs | Free browser-based prompt injection labs (direct and indirect injection leading to Azure access) in live cloud environments, no account of your own needed | [pwnedlabs.io/explore](https://pwnedlabs.io/explore) |
 | Manzambi AI Security Lab | Browser-based, no account. Attack and defend AI agents: prompt-injection levels and agent hijacks, plus defender practice on agent logs (investigations, Sigma-style detection rules, containment) and team workshop rooms | [manzambi.com/lab](https://www.manzambi.com/lab/) |
 | Securing Agentic Systems (AppSec.training) | Free course with 8 lessons and 8 hands-on labs on attacking and defending LLM agents: threat modeling, sandboxing, safe tool design, MCP security, authorization and guardrails. Ends with an exam and a certificate | [appsec.training](https://appsec.training/courses/securing-agentic-systems) · `Unverified` |
+| RansomLeak AI Security | Browser-based, no account. Simulated incidents covering the OWASP LLM, Agentic and MCP Top 10: spot a prompt injection, poisoned rules file or tampered MCP tool, then contain it and fix the cause | [ransomleak.com](https://ransomleak.com/catalogue/ai-security/) |
 
 ### 6.2 Vulnerable-by-Design Projects
 
